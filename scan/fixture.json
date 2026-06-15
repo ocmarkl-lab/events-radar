@@ -1,0 +1,4 @@
+[
+  {"name":"PCIM Expo & Conference","city":"Nuremberg","country":"DE","date_start":"2027-05-04","date_end":"2027-05-06","date_line":"Tue 4 – Thu 6 May 2027","score":3,"segment":"semicon","segment_label":"Semicon","types":["trade-show"],"geo":"dach","topics":["power-electronics"],"venue_sub":"x","cost_line":"dup test","details":[]},
+  {"name":"World of Quantum 2027","city":"Munich","country":"DE","date_start":"2027-06-22","date_end":"2027-06-25","date_line":"Tue 22 – Fri 25 Jun 2027","score":2,"segment":"quantum","segment_label":"Quantum","types":["trade-show"],"geo":"dach","topics":["quantum"],"venue_sub":"Messe München","cost_line":"Europe's quantum trade show","details":[{"dt":"Why","dd":"Quantum hardware buyers + founders."}]}
+]
