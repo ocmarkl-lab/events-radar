@@ -1,0 +1,39 @@
+name: weekly-scan
+on:
+  schedule:
+    - cron: '0 6 * * 1'      # Mondays 06:00 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Run radar scan
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL: claude-sonnet-4-6
+        run: node scan/scan.mjs
+      - name: Open PR if new events found
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          COUNT=$(node -e "console.log(JSON.parse(require('fs').readFileSync('proposed.json')).length)")
+          echo "proposed: $COUNT"
+          if [ "$COUNT" = "0" ]; then echo "Nothing new this week."; exit 0; fi
+          node -e "const fs=require('fs');const d=JSON.parse(fs.readFileSync('events.json'));const p=JSON.parse(fs.readFileSync('proposed.json'));d.events.push(...p);d.events.sort((a,b)=>(a.date_start||'9999').localeCompare(b.date_start||'9999'));d.meta=d.meta||{};d.meta.updated=new Date().toISOString().slice(0,10);fs.writeFileSync('events.json',JSON.stringify(d,null,2)+'\n');"
+          node validate-events.mjs events.json
+          BR="radar/scan-$(date +%Y-%m-%d)"
+          git config user.name  "events-radar-bot"
+          git config user.email "events-radar-bot@users.noreply.github.com"
+          git checkout -b "$BR"
+          git add events.json
+          git commit -m "radar: $COUNT proposed event(s) ($(date +%Y-%m-%d))"
+          git push -u origin "$BR"
+          BODY=$(node -e "console.log(JSON.parse(require('fs').readFileSync('proposed.json')).map(e=>'- **'+e.name+'** — '+e.city+', '+e.date_line+' (score '+e.score+')').join(String.fromCharCode(10)))")
+          printf 'Automated weekly scan proposed %s new event(s):\n\n%s\n\nReview, adjust scores if needed, then **merge to publish**. Add the `auto-publish` label to merge automatically.\n' "$COUNT" "$BODY" > pr-body.md
+          gh pr create --base main --head "$BR" --title "Radar: $COUNT new event(s) for review" --body-file pr-body.md

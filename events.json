@@ -1,0 +1,1316 @@
+{
+  "meta": {
+    "title": "Deeptech & Semiconductor Events Radar",
+    "maintainer": "Qube Advisors GmbH",
+    "window_note": "12-month rolling window (+ DSEI 2027 peek)",
+    "period_notes": {
+      "2026-11": "1 co-location",
+      "2027-01": "US allowlist",
+      "2027-03": "European trade-show cluster",
+      "2027-12": "Out-of-window peek"
+    }
+  },
+  "events": [
+    {
+      "id": "tech-tour-drones-innovation-2026",
+      "name": "Tech Tour Drones Innovation",
+      "city": "Brussels",
+      "country": "BE",
+      "date_start": "2026-06-01",
+      "date_end": "2026-06-02",
+      "date_line": "Mon 1 – Tue 2 Jun 2026",
+      "score": 3,
+      "segment": "defense",
+      "segment_label": "Defense",
+      "types": [
+        "investor"
+      ],
+      "geo": "eu",
+      "topics": [
+        "drones",
+        "defense"
+      ],
+      "venue_sub": "Tech Tour curated investment tour",
+      "cost_line": "Curated investor tour · drones primary topic",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Drones, defense"
+        },
+        {
+          "dt": "Why",
+          "dd": "Tech Tour curated investment-tour format. Drones primary topic."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://techtour.com/events/\">techtour.com/events</a>"
+        }
+      ]
+    },
+    {
+      "id": "hello-tomorrow-deep-tech-days-2026",
+      "name": "Hello Tomorrow Deep Tech Days",
+      "city": "Amsterdam",
+      "country": "NL",
+      "date_start": "2026-06-08",
+      "date_end": "2026-06-12",
+      "date_line": "Mon 8 – Fri 12 Jun 2026 (umbrella)",
+      "score": 3,
+      "segment": "deeptech-other",
+      "segment_label": "Deeptech",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "eu",
+      "topics": [
+        "deeptech",
+        "photonics",
+        "semiconductors",
+        "quantum",
+        "space",
+        "biotech"
+      ],
+      "venue_sub": "NDSM + Dutch tours (Wageningen / Delft / Enschede / Eindhoven)",
+      "cost_line": "Investor Day 10 Jun · Financing the Future + Women in DT Matchmaking 11 Jun · ~20 partner side events",
+      "badges": [
+        {
+          "cls": "coloc",
+          "text": "Wraps HT Summit"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Deeptech, photonics, semis, quantum, space, biotech"
+        },
+        {
+          "dt": "Why",
+          "dd": "Umbrella programme around Hello Tomorrow Summit. International delegations: Brazil, Finland, Japan, Australia."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://hello-tomorrow.org/deep-tech-days/\">hello-tomorrow.org/deep-tech-days</a>"
+        }
+      ]
+    },
+    {
+      "id": "superreturn-venture-2026",
+      "name": "SuperReturn Venture",
+      "city": "Berlin",
+      "country": "DE",
+      "date_start": "2026-06-08",
+      "date_end": "2026-06-10",
+      "date_line": "Mon 8 – Wed 10 Jun 2026",
+      "score": 2,
+      "segment": "deeptech-other",
+      "segment_label": "Deeptech",
+      "types": [
+        "investor"
+      ],
+      "geo": "dach",
+      "topics": [
+        "vc",
+        "lp-gp"
+      ],
+      "venue_sub": "Hotel Palace · Investor (LP-GP)",
+      "cost_line": "<strong>~1,000+ LPs/GPs</strong> · LPEA code <code>FKR3667LPEA</code> 10% off",
+      "badges": [
+        {
+          "cls": "rename",
+          "text": "Renamed"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Pre-SuperReturn LP-GP networking."
+        },
+        {
+          "dt": "Note",
+          "dd": "Rebranded \"SuperVenture\" → \"SuperReturn Venture\" for 2026."
+        }
+      ]
+    },
+    {
+      "id": "photonics21-partnership-annual-meeting-2026",
+      "name": "Photonics21 Partnership Annual Meeting",
+      "city": "Brussels",
+      "country": "BE",
+      "date_start": "2026-06-09",
+      "date_end": "2026-06-10",
+      "date_line": "Tue 9 – Wed 10 Jun 2026",
+      "score": 3,
+      "segment": "photonics",
+      "segment_label": "Photonics",
+      "types": [
+        "investor"
+      ],
+      "geo": "eu",
+      "topics": [
+        "photonics",
+        "eu-institutional"
+      ],
+      "venue_sub": "DoubleTree by Hilton Brussels City · EU photonics PPP",
+      "cost_line": "New Strategic Research and Innovation Agenda → European Commission",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "EU photonics PPP annual gathering. Key venue for understanding direction of EU photonics funding."
+        },
+        {
+          "dt": "Who",
+          "dd": "EC DG-RTD, Photonics21 board, national photonics-cluster leads."
+        }
+      ]
+    },
+    {
+      "id": "pcim-expo-conference-2026",
+      "name": "PCIM Expo & Conference",
+      "city": "Nuremberg",
+      "country": "DE",
+      "date_start": "2026-06-09",
+      "date_end": "2026-06-11",
+      "date_line": "Tue 9 – Thu 11 Jun 2026",
+      "score": 3,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "dach",
+      "topics": [
+        "semiconductors",
+        "power-electronics"
+      ],
+      "venue_sub": "Messe Nuremberg · Power electronics",
+      "cost_line": "<strong>650+ exhibitors · 16,500 participants</strong> · New AI &amp; Data Centers Stage 2026",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Power semis, SiC/GaN/IGBT, e-mobility, data-center power"
+        },
+        {
+          "dt": "Why",
+          "dd": "Largest international power-electronics expo. Direct fit for power-semi M&amp;A mandates."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://pcim.mesago.com/nuernberg/en/\">pcim.mesago.com</a>"
+        }
+      ]
+    },
+    {
+      "id": "gsa-european-executive-forum-2026",
+      "name": "GSA European Executive Forum",
+      "city": "Munich",
+      "country": "DE",
+      "date_start": "2026-06-11",
+      "date_end": "2026-06-11",
+      "date_line": "Thu 11 Jun 2026 (single day)",
+      "score": 3,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "investor"
+      ],
+      "geo": "dach",
+      "topics": [
+        "semiconductors",
+        "executive"
+      ],
+      "venue_sub": "Sofitel Munich Bayerpost · Semis exec leadership",
+      "cost_line": "Single-day exec format · Capgemini/imec/ATREG/Amkor core sponsors",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "GSA's flagship European semis-leadership gathering. The room for semi-mandate corp-dev contacts."
+        },
+        {
+          "dt": "Who",
+          "dd": "Semi-cap-eq, fabless, foundry CEOs/CFOs and corp dev (TSMC, Infineon, ASML, NXP, ARM, Bosch, imec partners)."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.gsaglobal.org/events/event/2026-eef/\">gsaglobal.org — 2026 EEF</a>"
+        }
+      ]
+    },
+    {
+      "id": "superreturn-tech-sovereignty-2026",
+      "name": "SuperReturn Tech Sovereignty",
+      "city": "Berlin",
+      "country": "DE",
+      "date_start": "2026-06-11",
+      "date_end": "2026-06-11",
+      "date_line": "Thu 11 Jun 2026 (single day)",
+      "score": 3,
+      "segment": "defense",
+      "segment_label": "Defense",
+      "types": [
+        "investor"
+      ],
+      "geo": "dach",
+      "topics": [
+        "defense",
+        "deeptech",
+        "vc"
+      ],
+      "venue_sub": "Hotel Palace · Defense / sovereignty",
+      "cost_line": "£200 discount with combined SuperReturn Venture pass",
+      "badges": [
+        {
+          "cls": "addon",
+          "text": "Add-on"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Day-after add-on to SuperReturn Venture. Defense / sovereignty themes."
+        }
+      ]
+    },
+    {
+      "id": "hello-tomorrow-global-summit-2026",
+      "name": "Hello Tomorrow Global Summit",
+      "city": "Amsterdam",
+      "country": "NL",
+      "date_start": "2026-06-11",
+      "date_end": "2026-06-12",
+      "date_line": "Thu 11 – Fri 12 Jun 2026",
+      "score": 3,
+      "segment": "deeptech-other",
+      "segment_label": "Deeptech",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "eu",
+      "topics": [
+        "deeptech",
+        "photonics",
+        "semiconductors",
+        "quantum",
+        "space",
+        "biotech"
+      ],
+      "venue_sub": "NDSM-Plein 90C · Hybrid (3,000+ attendees, 125 exhibitors)",
+      "cost_line": "Corporate €625 (from €1,250) · Investor €1,290 · CVC €1,450",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Tickets (EUR)",
+          "dd": "Corporate €625 · Investor €1,290 · CVC €1,450 · Ecosystem €95 · Startup €490 · Student €95"
+        },
+        {
+          "dt": "Why",
+          "dd": "Largest pan-European deeptech summit. Investor floor + startup showcase + corporate-VC scouts."
+        }
+      ]
+    },
+    {
+      "id": "ecio-european-conference-on-integrated-optics-2026",
+      "name": "ECIO — European Conference on Integrated Optics",
+      "city": "Zurich",
+      "country": "CH",
+      "date_start": "2026-06-15",
+      "date_end": "2026-06-17",
+      "date_line": "Mon 15 – Wed 17 Jun 2026",
+      "score": 3,
+      "segment": "photonics",
+      "segment_label": "Photonics",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "dach",
+      "topics": [
+        "photonics"
+      ],
+      "venue_sub": "ETH Zurich · Integrated photonics",
+      "cost_line": "Europe's longest-running integrated-photonics conference",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Strong overlap with the European integrated-photonics target universe."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.ecio-conference.org/\">ecio-conference.org</a>"
+        }
+      ]
+    },
+    {
+      "id": "silicon-saxony-days-20th-edition-2026",
+      "name": "Silicon Saxony Days — 20th Edition",
+      "city": "Dresden",
+      "country": "DE",
+      "date_start": "2026-06-15",
+      "date_end": "2026-06-17",
+      "date_line": "Mon 15 – Wed 17 Jun 2026 (exhibition Tue 16)",
+      "score": 3,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "dach",
+      "topics": [
+        "semiconductors",
+        "quantum",
+        "ai",
+        "manufacturing"
+      ],
+      "venue_sub": "International Airport Dresden · 9 thematic stages",
+      "cost_line": "<strong>1,000+ participants · 30%+ international</strong> · Topics: semis, AI, quantum, advanced manufacturing",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Semiconductors, AI, quantum, advanced manufacturing, cloud/software systems, supply chains"
+        },
+        {
+          "dt": "Why",
+          "dd": "20th edition. Dresden / Silicon Saxony cluster is Europe's largest semis-manufacturing region (Infineon, GlobalFoundries, X-FAB, Bosch megafab). Tier-1 venue for European semi M&amp;A buyer scoping in DACH."
+        },
+        {
+          "dt": "Who",
+          "dd": "Silicon Saxony ecosystem (Infineon, GF, X-FAB, Bosch), Fraunhofer IPMS, TU Dresden cfaed, EU Chips Act stakeholders."
+        },
+        {
+          "dt": "Format",
+          "dd": "Main stage + 9 thematic stages · Exhibition only on Tue 16 Jun"
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.silicon-saxony-day.de/\">silicon-saxony-day.de</a>"
+        }
+      ]
+    },
+    {
+      "id": "eurosatory-2026",
+      "name": "Eurosatory",
+      "city": "Paris",
+      "country": "FR",
+      "date_start": "2026-06-15",
+      "date_end": "2026-06-19",
+      "date_line": "Mon 15 – Fri 19 Jun 2026",
+      "score": 3,
+      "segment": "defense",
+      "segment_label": "Defense",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "eu",
+      "topics": [
+        "defense",
+        "drones",
+        "space"
+      ],
+      "venue_sub": "Paris Nord Villepinte, Halls 4 / 5a / 5b / 6",
+      "cost_line": "<strong>Visitor €60–€120</strong> · 185,000+ sqm · Badge mandatory + colour-printed",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Largest European defense show. Primary venue for defense-tech M&amp;A buyer scoping."
+        },
+        {
+          "dt": "Hours",
+          "dd": "Mon–Thu 09:00–17:00, Fri 09:00–15:00"
+        }
+      ]
+    },
+    {
+      "id": "semicon-taiwan-2026",
+      "name": "SEMICON Taiwan",
+      "city": "Taipei",
+      "country": "Asia",
+      "date_start": "2026-09-02",
+      "date_end": "2026-09-04",
+      "date_line": "Wed 2 – Fri 4 Sep 2026",
+      "score": 1,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "asia",
+      "topics": [
+        "semiconductors"
+      ],
+      "venue_sub": "Nangang Exhibition Center",
+      "cost_line": "TSMC ecosystem flagship",
+      "badges": [
+        {
+          "cls": "asia",
+          "text": "Asia allowlist"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Taiwan-buyer scoping (TSMC, UMC, Powerchip, ASE)."
+        }
+      ]
+    },
+    {
+      "id": "tech-tour-space-2026",
+      "name": "Tech Tour Space",
+      "city": "Bodø",
+      "country": "NO",
+      "date_start": "2026-09-10",
+      "date_end": "2026-09-11",
+      "date_line": "Thu 10 – Fri 11 Sep 2026",
+      "score": 2,
+      "segment": "space",
+      "segment_label": "Space",
+      "types": [
+        "investor"
+      ],
+      "geo": "eu",
+      "topics": [
+        "space"
+      ],
+      "venue_sub": "Norway · Investment tour",
+      "cost_line": "Andøya/Esrange launch ecosystem proximity",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Tech Tour space-tech edition."
+        }
+      ]
+    },
+    {
+      "id": "ecce-europe-2026",
+      "name": "ECCE Europe 2026 (EPE'26 ECCE Europe)",
+      "city": "Valencia",
+      "country": "ES",
+      "date_start": "2026-09-14",
+      "date_end": "2026-09-18",
+      "date_line": "Mon 14 – Fri 18 Sep 2026",
+      "score": 1,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "eu",
+      "topics": [
+        "power-electronics",
+        "gan",
+        "sic",
+        "semiconductors"
+      ],
+      "venue_sub": "Valencia Conference Center · IEEE PELS + ECPE",
+      "cost_line": "Europe's premier power-electronics conference + exhibition",
+      "badges": [
+        {
+          "cls": "new",
+          "text": "New"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Power electronics, GaN/SiC, conversion, drives"
+        },
+        {
+          "dt": "Why",
+          "dd": "Power-electronics origination — academic-skewed, lower buyer density than PCIM. Watch-level."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.ecce-europe.org/2026/\">ecce-europe.org/2026</a>"
+        }
+      ],
+      "added": "2026-06-15"
+    },
+    {
+      "id": "ecoc-european-conference-on-optical-communication-2026",
+      "name": "ECOC — European Conference on Optical Communication",
+      "city": "Malaga",
+      "country": "ES",
+      "date_start": "2026-09-20",
+      "date_end": "2026-09-24",
+      "date_line": "Sun 20 – Thu 24 Sep 2026 (exhibition 21-23)",
+      "score": 3,
+      "segment": "photonics",
+      "segment_label": "Photonics",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "eu",
+      "topics": [
+        "photonics",
+        "optical-comms"
+      ],
+      "venue_sub": "FYCMA Trade Fair and Congress Center",
+      "cost_line": "EPIC VIP networking 21 Sep · Booth Tour 23 Sep · TechWatch 21-23 Sep",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Europe's largest optical-comms event. EPIC hosts VIP networking + young-talent booth tour + TechWatch."
+        }
+      ]
+    },
+    {
+      "id": "tech-tour-quantum-defence-2026",
+      "name": "Tech Tour Quantum & Defence",
+      "city": "Berlin",
+      "country": "DE",
+      "date_start": "2026-10-08",
+      "date_end": "2026-10-09",
+      "date_line": "Thu 8 – Fri 9 Oct 2026",
+      "score": 3,
+      "segment": "quantum",
+      "segment_label": "Quantum",
+      "types": [
+        "investor"
+      ],
+      "geo": "dach",
+      "topics": [
+        "quantum",
+        "defense",
+        "deeptech"
+      ],
+      "venue_sub": "Investment tour · Twin primary topics",
+      "cost_line": "Tier-1 fit for deeptech M&amp;A mandates",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Twin primary topics (quantum + defense). Direct deeptech M&amp;A mandate fit."
+        }
+      ]
+    },
+    {
+      "id": "semicon-west-2026",
+      "name": "SEMICON West",
+      "city": "San Francisco",
+      "country": "US",
+      "date_start": "2026-10-13",
+      "date_end": "2026-10-15",
+      "date_line": "Tue 13 – Thu 15 Oct 2026",
+      "score": 1,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "us",
+      "topics": [
+        "semiconductors"
+      ],
+      "venue_sub": "Moscone Center",
+      "cost_line": "LAM · KLA · Synopsys · Cadence routinely exhibit",
+      "badges": [
+        {
+          "cls": "us",
+          "text": "US allowlist"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "US flagship semis trade show."
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gtc-berlin-2026",
+      "name": "NVIDIA GTC Berlin",
+      "city": "Berlin",
+      "country": "DE",
+      "date_start": "2026-10-20",
+      "date_end": "2026-10-22",
+      "date_line": "Tue 20 – Thu 22 Oct 2026",
+      "score": 3,
+      "segment": "deeptech-other",
+      "segment_label": "Deeptech",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "dach",
+      "topics": [
+        "ai",
+        "robotics",
+        "deep-learning",
+        "deeptech",
+        "semiconductors"
+      ],
+      "venue_sub": "STATION-Berlin · Keynote at Tempodrom · AI / robotics / deep learning",
+      "cost_line": "Jensen Huang keynote Wed 21 Oct (Tempodrom) · NVIDIA's flagship European AI conference",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "AI, accelerated computing, robotics, deep learning, sovereign AI, semiconductors"
+        },
+        {
+          "dt": "Why",
+          "dd": "NVIDIA's first dedicated European GTC. Magnet for the European AI / deeptech / semi ecosystem — GPU-compute primes, AI startups, robotics OEMs and CVCs converge in Berlin."
+        },
+        {
+          "dt": "Venue",
+          "dd": "STATION-Berlin, Luckenwalder Str. 4–6, 10963 Berlin (keynote at Tempodrom)"
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.nvidia.com/en-eu/gtc/\">nvidia.com/en-eu/gtc</a>"
+        }
+      ]
+    },
+    {
+      "id": "deep-tech-summit-2026",
+      "name": "Deep Tech Summit",
+      "city": "Warsaw",
+      "country": "PL",
+      "date_start": "2026-10-26",
+      "date_end": "2026-10-27",
+      "date_line": "Mon 26 – Tue 27 Oct 2026",
+      "score": 2,
+      "segment": "deeptech-other",
+      "segment_label": "Deeptech",
+      "types": [
+        "investor"
+      ],
+      "geo": "eu",
+      "topics": [
+        "deeptech",
+        "vc"
+      ],
+      "venue_sub": "CEE deeptech marketplace",
+      "cost_line": "~1,000 participants · 250 startups · 150 investors · 300 scientists",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "CEE's largest deeptech investor + scientist marketplace."
+        },
+        {
+          "dt": "Tickets",
+          "dd": "Business/Corporate €235-290 · Investor €290-350 · Startup €240-250 · Scientist €199"
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://deeptechsummit.eu/\">deeptechsummit.eu</a>"
+        }
+      ]
+    },
+    {
+      "id": "pic-summit-europe-2026",
+      "name": "PIC Summit Europe",
+      "city": "Eindhoven",
+      "country": "NL",
+      "date_start": "2026-11-03",
+      "date_end": "2026-11-04",
+      "date_line": "Tue 3 – Wed 4 Nov 2026",
+      "score": 3,
+      "segment": "photonics",
+      "segment_label": "Photonics",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "dach",
+      "topics": [
+        "photonics",
+        "semiconductors"
+      ],
+      "venue_sub": "PhotonDelta flagship",
+      "cost_line": "Global Photonics Engineering Contest finals · €2M + €100k prize",
+      "badges": [
+        {
+          "cls": "coloc",
+          "text": "Co-located"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "PhotonDelta-hosted Dutch integrated-photonics flagship."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.photondelta.com/events/\">photondelta.com/events</a>"
+        }
+      ]
+    },
+    {
+      "id": "tech-tour-next-gen-ic-2026",
+      "name": "Tech Tour Next Gen IC",
+      "city": "Eindhoven",
+      "country": "NL",
+      "date_start": "2026-11-03",
+      "date_end": "2026-11-04",
+      "date_line": "Tue 3 – Wed 4 Nov 2026",
+      "score": 3,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "investor"
+      ],
+      "geo": "dach",
+      "topics": [
+        "semiconductors"
+      ],
+      "venue_sub": "Investment tour",
+      "cost_line": "imec/PhotonDelta scaleup network",
+      "badges": [
+        {
+          "cls": "coloc",
+          "text": "Co-located"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Co-located with PIC Summit Europe."
+        }
+      ]
+    },
+    {
+      "id": "semicon-europa-2026",
+      "name": "SEMICON Europa",
+      "city": "Munich",
+      "country": "DE",
+      "date_start": "2026-11-10",
+      "date_end": "2026-11-13",
+      "date_line": "Tue 10 – Fri 13 Nov 2026",
+      "score": 3,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "dach",
+      "topics": [
+        "semiconductors"
+      ],
+      "venue_sub": "Messe München · co-located with <strong>electronica</strong> + <strong>productronica</strong> 2026",
+      "cost_line": "<strong>8,000+ visitors</strong> · \"Global Collaborations for European Economic Resilience\"",
+      "badges": [
+        {
+          "cls": "coloc",
+          "text": "+ electronica · productronica"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Even-year mega co-location: electronica + productronica + SEMICON Europa share Messe München (~80,000 visitors) — the biggest European electronics buyer gathering. Relevant for SMT (Keiron) and power-electronics acquirers."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.semiconeuropa.org/\">semiconeuropa.org</a>"
+        }
+      ]
+    },
+    {
+      "id": "innospace-masters-final-event-2026",
+      "name": "INNOspace Masters — Final Event",
+      "city": "Berlin",
+      "country": "DE",
+      "date_start": "2026-11-12",
+      "date_end": "2026-11-12",
+      "date_line": "Thu 12 Nov 2026",
+      "score": 3,
+      "segment": "space",
+      "segment_label": "Space",
+      "types": [
+        "demo-day"
+      ],
+      "geo": "dach",
+      "topics": [
+        "space",
+        "deeptech"
+      ],
+      "venue_sub": "Futurium · Demo day / awards",
+      "cost_line": "Challenges: DLR · ESA BIC · ESA BA · Airbus · Mercedes-Benz · OHB",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "DLR/AZO innovation competition."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://innospace-masters.de/final-event/\">innospace-masters.de/final-event</a>"
+        }
+      ]
+    },
+    {
+      "id": "space-tech-expo-europe-2026",
+      "name": "Space Tech Expo Europe",
+      "city": "Bremen",
+      "country": "DE",
+      "date_start": "2026-11-17",
+      "date_end": "2026-11-19",
+      "date_line": "Tue 17 – Thu 19 Nov 2026",
+      "score": 3,
+      "segment": "space",
+      "segment_label": "Space",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "dach",
+      "topics": [
+        "space"
+      ],
+      "venue_sub": "MESSE BREMEN, Halls 4 / 5 / 6 / 7 / 4.1",
+      "cost_line": "<strong>800+ exhibitors · 10,000+ professionals</strong>",
+      "badges": [
+        {
+          "cls": "verify",
+          "text": "Verify"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Europe's largest B2B space-tech trade fair."
+        },
+        {
+          "dt": "Address",
+          "dd": "Findorffstrasse 101, 28215 Bremen"
+        }
+      ]
+    },
+    {
+      "id": "slush-2026",
+      "name": "Slush",
+      "city": "Helsinki",
+      "country": "FI",
+      "date_start": "2026-11-18",
+      "date_end": "2026-11-19",
+      "date_line": "Wed 18 – Thu 19 Nov 2026",
+      "score": 3,
+      "segment": "deeptech-other",
+      "segment_label": "Deeptech",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "eu",
+      "topics": [
+        "deeptech",
+        "vc"
+      ],
+      "venue_sub": "Helsinki Expo and Convention Centre",
+      "cost_line": "<strong>13,000+ attendees</strong> · 600+ side events · 80% Nordics/UK/DACH/FR/BeNeLux/CEE",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "World's most founder-focused startup event. Massive volume of European deeptech founders + VCs in one place."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://slush.org/\">slush.org</a>"
+        }
+      ]
+    },
+    {
+      "id": "efecs-2026",
+      "name": "EFECS 2026 — European Forum for Electronic Components & Systems",
+      "city": "Helsinki",
+      "country": "FI",
+      "date_start": "2026-12-02",
+      "date_end": "2026-12-03",
+      "date_line": "Wed 2 – Thu 3 Dec 2026",
+      "score": 2,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "eu",
+      "topics": [
+        "semiconductors",
+        "eu-institutional",
+        "chips-act",
+        "policy"
+      ],
+      "venue_sub": "Messukeskus Helsinki · AENEAS / EPoSS / INSIDE + Chips JU",
+      "cost_line": "~700+ ECS stakeholders · \"Semiconductors at the crossroads\"",
+      "badges": [
+        {
+          "cls": "new",
+          "text": "New"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Semiconductors, EU industrial strategy, Chips JU funding"
+        },
+        {
+          "dt": "Why",
+          "dd": "Policy + corporate + SME density; DACH/Benelux stakeholders. Ecosystem side-events across the week."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://efecs.eu/\">efecs.eu</a>"
+        }
+      ],
+      "added": "2026-06-15"
+    },
+    {
+      "id": "semicon-japan-2026",
+      "name": "SEMICON Japan",
+      "city": "Tokyo",
+      "country": "Asia",
+      "date_start": "2026-12-09",
+      "date_end": "2026-12-11",
+      "date_line": "Wed 9 – Fri 11 Dec 2026 (10:00 – 17:00)",
+      "score": 1,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "asia",
+      "topics": [
+        "semiconductors"
+      ],
+      "venue_sub": "Tokyo Big Sight, Koto · Free entry",
+      "cost_line": "Co-located: APCS · ADIS · Metrology &amp; Inspection summits",
+      "badges": [
+        {
+          "cls": "asia",
+          "text": "Asia allowlist"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Japan flagship. Free admission."
+        },
+        {
+          "dt": "Who",
+          "dd": "Tokyo Electron, SUMCO, Disco, Renesas, Sony, Asian fabless."
+        }
+      ]
+    },
+    {
+      "id": "ces-2027",
+      "name": "CES",
+      "city": "Las Vegas",
+      "country": "US",
+      "date_start": "2027-01-06",
+      "date_end": "2027-01-09",
+      "date_line": "Wed 6 – Sat 9 Jan 2027",
+      "score": 1,
+      "segment": "deeptech-other",
+      "segment_label": "Deeptech",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "us",
+      "topics": [
+        "consumer-electronics",
+        "semiconductors",
+        "ai"
+      ],
+      "venue_sub": "Las Vegas Convention Center · 12+ official venues",
+      "cost_line": "World's largest consumer-tech trade show",
+      "badges": [
+        {
+          "cls": "us",
+          "text": "US allowlist"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Consumer electronics, semiconductors, AI, automotive"
+        },
+        {
+          "dt": "Why",
+          "dd": "Most semi primes show flagship product launches here."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.ces.tech/\">ces.tech</a>"
+        }
+      ]
+    },
+    {
+      "id": "spie-photonics-west-2027",
+      "name": "SPIE Photonics West",
+      "city": "San Francisco",
+      "country": "US",
+      "date_start": "2027-01-30",
+      "date_end": "2027-02-04",
+      "date_line": "Sat 30 Jan – Thu 4 Feb 2027",
+      "score": 1,
+      "segment": "photonics",
+      "segment_label": "Photonics",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "us",
+      "topics": [
+        "photonics"
+      ],
+      "venue_sub": "Moscone Center",
+      "cost_line": "BiOS Expo 30–31 Jan · Exhibition 2–4 Feb · Abstracts due ~22 Jul",
+      "badges": [
+        {
+          "cls": "us",
+          "text": "US allowlist"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Largest global photonics trade show."
+        }
+      ]
+    },
+    {
+      "id": "mwc-barcelona-2027",
+      "name": "MWC Barcelona",
+      "city": "Barcelona",
+      "country": "ES",
+      "date_start": "2027-03-01",
+      "date_end": "2027-03-04",
+      "date_line": "Mon 1 – Thu 4 Mar 2027",
+      "score": 3,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "eu",
+      "topics": [
+        "semiconductors",
+        "telecom",
+        "ai"
+      ],
+      "venue_sub": "Fira Gran Via · 8 halls / 200,000+ sqm",
+      "cost_line": "<strong>2,900+ exhibitors · 105,000+ attendees</strong>",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Semiconductors, telecom, AI"
+        },
+        {
+          "dt": "Why",
+          "dd": "World's largest connectivity / mobile / telecom-semi event. Direct fit for telecom-semi M&amp;A mandates."
+        },
+        {
+          "dt": "Who",
+          "dd": "Mobile OEMs, telecom operators, modem/RF silicon (Qualcomm, MediaTek, Samsung S.LSI), Ministerial Programme delegations."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.mwcbarcelona.com/\">mwcbarcelona.com</a>"
+        }
+      ]
+    },
+    {
+      "id": "european-robotics-forum-2027",
+      "name": "European Robotics Forum",
+      "city": "Birmingham",
+      "country": "UK",
+      "date_start": "2027-03-02",
+      "date_end": "2027-03-04",
+      "date_line": "Tue 2 – Thu 4 Mar 2027",
+      "score": 3,
+      "segment": "robotics",
+      "segment_label": "Robotics",
+      "types": [
+        "conference-hybrid"
+      ],
+      "geo": "eu",
+      "topics": [
+        "robotics",
+        "ai"
+      ],
+      "venue_sub": "ICC Birmingham",
+      "cost_line": "1,000+ experts · EU robotics + AI community flagship",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "EU robotics + AI community flagship. KUKA + euRobotics ecosystem."
+        },
+        {
+          "dt": "Who",
+          "dd": "European robotics OEMs (KUKA, ABB, Universal Robots, Fanuc EU), academic robotics labs, EU robotics-PPP."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://erf2027.eu/\">erf2027.eu</a>"
+        }
+      ]
+    },
+    {
+      "id": "embedded-world-2027",
+      "name": "embedded world",
+      "city": "Nuremberg",
+      "country": "DE",
+      "date_start": "2027-03-16",
+      "date_end": "2027-03-18",
+      "date_line": "Tue 16 – Thu 18 Mar 2027",
+      "score": 3,
+      "segment": "semicon",
+      "segment_label": "Semicon",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "dach",
+      "topics": [
+        "semiconductors",
+        "embedded-systems",
+        "iot"
+      ],
+      "venue_sub": "Messe Nuremberg · Embedded systems · 25th edition",
+      "cost_line": "<strong>1,000 exhibitors · 30,000+ visitors · 36,000+ buyers</strong>",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "World's leading embedded-systems trade show. Direct fit for embedded-MCU/SoC/RTOS M&amp;A mandates."
+        },
+        {
+          "dt": "Who",
+          "dd": "MCU/SoC primes (NXP, STM, Infineon, Renesas, TI, Nordic, Espressif), embedded-Linux/RTOS vendors, IoT module makers."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.embedded-world.de/en\">embedded-world.de</a>"
+        }
+      ]
+    },
+    {
+      "id": "automatica-2027",
+      "name": "automatica",
+      "city": "Munich",
+      "country": "DE",
+      "date_start": "2027-06-22",
+      "date_end": "2027-06-25",
+      "date_line": "Tue 22 – Fri 25 Jun 2027",
+      "score": 3,
+      "segment": "robotics",
+      "segment_label": "Robotics",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "dach",
+      "topics": [
+        "robotics",
+        "ai",
+        "manufacturing"
+      ],
+      "venue_sub": "Messe Munich · Biennial",
+      "cost_line": "World's leading smart-automation + robotics trade fair",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Industrial-robotics OEMs + cobot players + AI-vision systems."
+        },
+        {
+          "dt": "Who",
+          "dd": "KUKA, ABB, Fanuc, Yaskawa, Universal Robots, automotive OEMs."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://automatica-munich.com/en/\">automatica-munich.com</a>"
+        }
+      ]
+    },
+    {
+      "id": "dsei-defence-security-equipment-international-2027",
+      "name": "DSEI — Defence & Security Equipment International",
+      "city": "London",
+      "country": "UK",
+      "date_start": "2027-09-07",
+      "date_end": "2027-09-10",
+      "date_line": "Tue 7 – Fri 10 Sep 2027",
+      "score": 3,
+      "segment": "defense",
+      "segment_label": "Defense",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "eu",
+      "topics": [
+        "defense"
+      ],
+      "venue_sub": "ExCeL London · Biennial",
+      "cost_line": "<strong>1,600+ exhibitors · 45,000+ visitors</strong> · 90+ country delegations",
+      "badges": [],
+      "details": [
+        {
+          "dt": "Topics",
+          "dd": "Defense, aerospace, land, naval, security, joint forces"
+        },
+        {
+          "dt": "Why",
+          "dd": "The UK / Commonwealth counterpart to Eurosatory. Government officials + military delegations + industry primes. Specialised zones: Aerospace · Land · Naval · Security · Joint."
+        },
+        {
+          "dt": "Who",
+          "dd": "UK MoD, US DoD delegations, Five Eyes + EU MoDs, defense primes (BAE, Babcock, Thales UK, Lockheed Martin, Boeing Defense), defense-tech VCs."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://www.dsei.co.uk/\">dsei.co.uk</a>"
+        }
+      ]
+    },
+    {
+      "id": "irex-international-robot-exhibition",
+      "name": "iREX — International Robot Exhibition",
+      "city": "Tokyo",
+      "country": "Asia",
+      "date_start": "2027-12-01",
+      "date_end": "2027-12-04",
+      "date_line": "Early Dec 2027 (TBC)",
+      "score": 1,
+      "segment": "robotics",
+      "segment_label": "Robotics",
+      "types": [
+        "trade-show"
+      ],
+      "geo": "asia",
+      "topics": [
+        "robotics"
+      ],
+      "venue_sub": "Tokyo Big Sight · Biennial",
+      "cost_line": "300+ exhibitors · 100,000+ visitors · Largest global robotics expo",
+      "badges": [
+        {
+          "cls": "asia",
+          "text": "Asia allowlist"
+        },
+        {
+          "cls": "future",
+          "text": "Out of window"
+        }
+      ],
+      "details": [
+        {
+          "dt": "Why",
+          "dd": "Biennial (odd years)."
+        },
+        {
+          "dt": "Who",
+          "dd": "Fanuc, Yaskawa, Kawasaki, Mitsubishi, Doosan, Hyundai Robotics."
+        },
+        {
+          "dt": "Link",
+          "dd": "<a href=\"https://irex.jara.jp/\">irex.jara.jp</a>"
+        }
+      ]
+    }
+  ]
+}
