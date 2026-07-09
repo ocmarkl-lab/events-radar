@@ -328,6 +328,10 @@
   }
   .info-banner strong { font-weight: 700; }
 
+  /* Attended history (past events, auto-archived) */
+  .month.history .month-head h2 { color: var(--ink-mute); }
+  .event-card.archived { filter: saturate(.55); }
+
   footer {
     border-top: 1px solid var(--line); margin-top: 40px;
     padding: 20px 32px 30px; font-size: 12px; color: var(--ink-mute);
@@ -352,12 +356,12 @@
 
 <header class="page-head">
   <h1>Deeptech &amp; Semiconductor Events Radar</h1>
-  <div class="subtitle">Maintained by Qube Advisors GmbH · Updated 29 May 2026 · 12-month rolling window (+ DSEI 2027 peek)</div>
+  <div class="subtitle">Maintained by Qube Advisors GmbH · Updated 9 Jul 2026 · 12-month rolling window (+ DSEI 2027 peek)</div>
   <div class="meta-row">
-    <div class="stat"><span class="num">33</span><span class="lbl">Events tracked</span></div>
-    <div class="stat"><span class="num">24</span><span class="lbl">Priority (score 3)</span></div>
+    <div class="stat"><span class="num" id="eventsCount">33</span><span class="lbl">Events tracked</span></div>
+    <div class="stat"><span class="num" id="priorityCount">24</span><span class="lbl">Priority (score 3)</span></div>
     <div class="stat"><span class="num" id="attendCount" style="color: var(--attend-dark);">0</span><span class="lbl">Attending</span></div>
-    <div class="stat"><span class="num">DE&nbsp;11 · NL&nbsp;3 · BE&nbsp;3 · ES&nbsp;2 · UK&nbsp;2 · FR&nbsp;1 · CH&nbsp;1 · NO&nbsp;1 · FI&nbsp;1 · PL&nbsp;1 · US&nbsp;3 · Asia&nbsp;3</span><span class="lbl">Geo split</span></div>
+    <div class="stat"><span class="num" id="geoSplit">DE&nbsp;11 · NL&nbsp;3 · BE&nbsp;3 · ES&nbsp;2 · UK&nbsp;2 · FR&nbsp;1 · CH&nbsp;1 · NO&nbsp;1 · FI&nbsp;1 · PL&nbsp;1 · US&nbsp;3 · Asia&nbsp;3</span><span class="lbl">Geo split</span></div>
   </div>
 </header>
 
@@ -1091,10 +1095,16 @@
     </div>
   </section>
 
+  <!-- ATTENDED — HISTORY (auto-populated with past events marked attending) -->
+  <section class="month history" id="attendedHistory" style="display:none">
+    <div class="month-head"><h2>Attended — history</h2><span class="count" id="historyCount"></span></div>
+    <div class="events" id="historyEvents"></div>
+  </section>
+
 </main>
 
 <footer>
-  Maintained by Qube Advisors GmbH · Auto-updated weekly · 33 events tracked<br>
+  Maintained by Qube Advisors GmbH · Auto-updated weekly · <span id="footerCount">33 events tracked</span><br>
   <a href="https://qubeadvisors.de/" style="color: inherit;">qubeadvisors.de</a>
 </footer>
 
@@ -1224,7 +1234,7 @@
 
   const attendCountEl = document.getElementById('attendCount');
   const refreshAttendCount = () => {
-    attendCountEl.textContent = document.querySelectorAll('.event-card.attending').length;
+    attendCountEl.textContent = document.querySelectorAll('.event-card.attending:not(.archived)').length;
   };
 
   const cards = [...document.querySelectorAll('.event-card')];
@@ -1253,6 +1263,7 @@
       sync();
       refreshAttendCount();
       if (currentFilter === 'attending') applyFilter('attending');
+      if (card.classList.contains('archived')) archivePast();
       pushRemote(id, on);
     });
     // Discreet: the toggle lives at the bottom of the expandable details.
@@ -1285,13 +1296,93 @@
     set.forEach(x => attending.add(x));
     saveAttending(attending);
     refreshAttendCount();
+    archivePast();
     if (currentFilter === 'attending') applyFilter('attending');
   }
 
-  // Pull on load, on tab focus, and every 60s so devices stay in sync.
+  // ---- Archive past events -----------------------------------------------
+  // Anything whose end date has passed leaves the main timeline automatically.
+  // Attended events move to the "Attended — history" section; the rest are
+  // hidden (kept in the DOM, so a late attending sync can still restore them).
+  const cardEndDate = (card) => {
+    const dl = (card.querySelector('.date-line')?.textContent || '');
+    const re = /([0-3]?\d)\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\s+(20\d{2})/gi;
+    let m, last = null;
+    while ((m = re.exec(dl))) last = new Date(+m[3], MONTHS[m[2].slice(0, 3).toLowerCase()], +m[1], 23, 59);
+    if (last) return last;
+    const ym = card.closest('.month')?.dataset.month;              // e.g. "2027-12"
+    if (ym) { const [y, mo] = ym.split('-').map(Number); return new Date(y, mo, 0, 23, 59); }
+    return null;
+  };
+  const historySection = document.getElementById('attendedHistory');
+  const historyEvents  = document.getElementById('historyEvents');
+  const historyCountEl = document.getElementById('historyCount');
+
+  function archivePast() {
+    const now = new Date();
+    cards.forEach(card => {
+      if (card.classList.contains('archived')) return;
+      const end = cardEndDate(card);
+      if (end && end < now) {
+        card.classList.add('archived');
+        card.dataset.end = end.toISOString();
+        historyEvents.appendChild(card);
+      }
+    });
+    [...historyEvents.children]                                    // newest first
+      .sort((a, b) => (b.dataset.end || '').localeCompare(a.dataset.end || ''))
+      .forEach(el => historyEvents.appendChild(el));
+    let visible = 0;
+    [...historyEvents.children].forEach(el => {
+      const on = el.classList.contains('attending');
+      el.style.display = on ? '' : 'none';
+      if (on) visible++;
+    });
+    historyCountEl.textContent = '· ' + visible + ' attended';
+    historySection.style.display = visible ? '' : 'none';
+    refreshStats();
+  }
+
+  // Recompute header stats, footer count and month counts from live cards.
+  function refreshStats() {
+    const live = cards.filter(c => !c.classList.contains('archived'));
+    document.getElementById('eventsCount').textContent = live.length;
+    document.getElementById('priorityCount').textContent = live.filter(c => c.dataset.score === '3').length;
+    const geo = { dach: 0, eu: 0, us: 0, asia: 0 };
+    live.forEach(c => { if (geo[c.dataset.geo] !== undefined) geo[c.dataset.geo]++; });
+    document.getElementById('geoSplit').innerHTML =
+      'DACH&nbsp;' + geo.dach + ' · EU&nbsp;' + geo.eu + ' · US&nbsp;' + geo.us + ' · Asia&nbsp;' + geo.asia;
+    document.getElementById('footerCount').textContent = live.length + ' events tracked';
+    document.querySelectorAll('.month:not(.history)').forEach(mth => {
+      const n = mth.querySelectorAll('.event-card').length;
+      const cEl = mth.querySelector('.count');
+      if (cEl) cEl.textContent = cEl.textContent.replace(/\d+\s+events?/, n + (n === 1 ? ' event' : ' events'));
+      mth.style.display = n ? '' : 'none';
+    });
+  }
+  archivePast();
+
+  // Seeded attending marks — inserted server-side once (ignore-duplicates), so
+  // a later unmark on any device is never overridden by the seed.
+  const SEED_ATTENDING = [
+    'ecoc-european-conference-on-optical-communication-sun-20-thu-24-sep-2026-exhibition-21-23',
+    'semicon-west-tue-13-thu-15-oct-2026',
+  ];
+  async function seedAttending() {
+    if (!SYNC || !SEED_ATTENDING.length) return;
+    try {
+      await fetch(SB_REST() + '?on_conflict=id', {
+        method: 'POST',
+        headers: Object.assign(sbHeaders(), { 'Prefer': 'resolution=ignore-duplicates' }),
+        body: JSON.stringify(SEED_ATTENDING.map(id => ({ id, marked: true }))),
+      });
+    } catch (e) { /* offline — seed retries on next load */ }
+  }
+
+  // Pull on load (after seeding), on tab focus, and every 60s so devices stay in sync.
   if (SYNC) {
     const pull = async () => { const r = await fetchRemote(); if (r) applyAttendingSet(r); };
-    pull();
+    seedAttending().then(pull, pull);
     window.addEventListener('focus', pull);
     setInterval(pull, 60000);
   }
@@ -1301,6 +1392,7 @@
   const applyFilter = (f) => {
     currentFilter = f;
     document.querySelectorAll('.event-card').forEach(card => {
+      if (card.classList.contains('archived')) return;   // history manages its own visibility
       let show = false;
       if (f === 'all') show = true;
       else if (f === 'attending') show = card.classList.contains('attending');
@@ -1312,7 +1404,7 @@
       card.style.display = show ? '' : 'none';
     });
 
-    document.querySelectorAll('.month').forEach(m => {
+    document.querySelectorAll('.month:not(.history)').forEach(m => {
       const anyVisible = [...m.querySelectorAll('.event-card')].some(c => c.style.display !== 'none');
       m.style.display = anyVisible ? '' : 'none';
     });
