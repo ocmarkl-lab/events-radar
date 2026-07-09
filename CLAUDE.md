@@ -15,8 +15,19 @@ When Oliver adds a new event and approves it (i.e. confirms the card looks right
 "push it", "ship it", "yes"). If the event has only been drafted but not yet approved,
 keep it on the feature branch and wait for approval before touching `main`.
 
-When updating an event, also keep these in sync in `index.html`:
-- Header stats: events tracked, priority (score 3) count, geo split.
-- The relevant month-section `.count`.
-- Footer "N events tracked".
-- The "Updated DD Mon YYYY" date in the subtitle.
+## Automatic behaviours (added Jul 2026)
+
+- Header stats (events tracked, priority count, geo split), month-section `.count`s
+  and the footer count are recomputed client-side on load — do NOT hand-edit them.
+- Past events auto-archive on page load: attended ones move to the
+  "Attended — history" section at the bottom; unattended past cards are hidden
+  (kept in the DOM so a late attending sync can restore them). No manual pruning.
+- `SEED_ATTENDING` (in the script) inserts attending marks server-side once
+  (ignore-duplicates), so marks can be set via a commit without overriding a
+  later unmark. Entries can stay in the array after they've synced.
+- Only the "Updated DD Mon YYYY" date in the subtitle is still maintained by hand.
+
+## Deployment
+
+- Render: https://events-radar.onrender.com — `render.yaml` blueprint, auto-deploys on push to `main`.
+- GitHub Pages: https://ocmarkl-lab.github.io/events-radar/ — also serves `main`.
